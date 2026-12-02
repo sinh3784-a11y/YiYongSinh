@@ -36,7 +36,7 @@ export const projects: Project[] = [
     backendUrl: "https://github.com/TOURISM-PROJECT-SPRING/backend",
 
     // Live Website / Domain
-    demoUrl: "https://frontend-pso1qhcgk-yi-yongsinh-s-projects.vercel.app/",
+    demoUrl: "https://frontend-five-flax-uvf62aosky.vercel.app/",
   },
 
   {
